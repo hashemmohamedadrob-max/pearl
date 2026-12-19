@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden;
+  font-family: 'Aref Ruqaa', Tahoma, sans-serif; }
+canvas { display: block; touch-action: none; cursor: grab; }
+canvas:active { cursor: grabbing; }
+#msg { position: fixed; top: 5%; width: 100%; text-align: center; color: #ffc2d1;
+  pointer-events: none; opacity: 0; animation: show 3s ease 8s forwards;
+  text-shadow: 0 0 14px #ff3d6e, 0 0 30px #c2185b; }
+#msg .t { font-size: clamp(22px, 5vw, 40px); }
+#msg .s { font-size: clamp(16px, 3.5vw, 26px); margin-top: 6px; opacity: .9; }
+#hint { position: fixed; bottom: 18px; width: 100%; text-align: center; margin: 0;
+  color: #ff9ec4; font-size: 15px; opacity: .8; pointer-events: none; transition: opacity 1s; }
+#mode { position: fixed; bottom: 12px; right: 12px; font: inherit; font-size: 15px;
+  color: #ffd3e0; background: rgba(120, 10, 50, .55); border: 1px solid #ff7aa8;
+  border-radius: 20px; padding: 8px 16px; cursor: pointer; backdrop-filter: blur(4px); }
+@keyframes show { to { opacity: 1; } }
